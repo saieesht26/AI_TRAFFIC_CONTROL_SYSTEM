@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.env
+traffic.db
+*.db
+.DS_Store
+Thumbs.db
+.thonny/
